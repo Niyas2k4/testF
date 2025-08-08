@@ -1,0 +1,527 @@
+*{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#outerdiv{
+    width: 100%;
+    height: 300vh;
+    background-color: rgba(0, 0, 0, 0.91);
+    color: white;
+    position: absolute;
+}
+#navdiv{
+    width: 100%;
+    height: 120px;
+    position: relative;
+    padding-left: 120px;
+    padding-right: 60px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    color: grey;
+    background: transparent;
+    
+   
+    
+    
+}
+#cyber-logo{
+   
+        height: 300px;
+        width: 300px;
+        background-image: url(cyber.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        /* z-index: 1; */
+    }
+#navinnernav2{
+    position: relative;
+    
+}
+#searchicon{
+    position: absolute;
+    top: 13px;
+    left: 5px;
+}
+
+#navinnernav2 input{
+    background-color: rgba(0, 0, 0, 0.77);
+    color: grey;
+    border: none;
+    border-radius: 25px;
+    padding: 12px;
+    text-indent: 25px;
+}
+
+#navinnernav3 a{
+    padding: 15px;
+    text-decoration: none;
+    color: gray;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 13px;
+}
+#navinnernav3 a:hover{
+    color: violet;
+}
+
+#nav-button{
+    /* justify-items: center; */
+    
+   width: 100px;
+   text-align: left;
+    padding: 10px;
+    /* height: 30px; */
+    position: relative;
+    /* font-size: 15px; */
+    border-radius: 24px;
+    /* display: inline-flex; */
+    /* justify-content: center; */
+    background-color: gray;
+    
+}
+#nav-button-guy{
+    border-radius: 15px;
+    /* display: inline-block; */
+    height: 20px;
+    position: absolute;
+    top: 4px;
+    right: 10px;
+    
+    width: 20px;
+    
+    
+}
+#outerdiv2{
+    width: 90%;
+    height: 260vh;
+    margin: auto;
+    border-radius: 22px;
+    padding: 70px;
+    background-color: rgba(48, 48, 46, 0.763);
+}
+
+#od2id1{
+    width: 100%;
+    height: 400px;
+    margin: auto;
+    margin-bottom: 1cm;
+    border-radius: 22px;
+    text-align: left;
+    padding: 40px;
+    
+    background-image: url(od2id1-guy.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#od2id1 h1,h4 {
+    padding: 20px;
+}
+
+#od2id1-button{
+    /* justify-items: center; */
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 24px;
+    margin-left: 15PX;
+    background-color: rgba(203, 50, 96, 0.795);
+    
+}
+
+#odid2button{
+    padding: 12px;
+    border: none;
+    border-radius: 24px;
+    background-color: rgba(219, 63, 162, 0.822);
+    position: absolute;
+    top: 96vh;
+    left: 75vh;
+}
+
+
+#od2id2{
+    width: 100%;
+    height: 700px;
+    margin: auto;
+    margin-bottom: 1cm;
+    border-radius: 22px;
+    text-align: left;
+    padding: 40px;
+    padding-top: 80px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    
+    align-items: center;
+   
+    justify-content: space-evenly;
+    background-color: rgb(0, 0, 0);
+    
+}
+#od2id2h1{
+    position: absolute;
+    top: 40px;
+    left: 40px;
+}
+
+#gamecard1{
+    width: 220px;
+    height: 250px;
+    margin: 5mm;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background-color: rgb(13, 20, 20);
+}
+#gamecard1-image{
+    width: 180px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-image: url(gamecard1img.jpg);
+}
+#gamecard1-content1{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gamecard1-content2{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+
+#gamecard2{
+    width: 220px;
+    height: 250px;
+    margin: 5mm;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background-color: rgb(13, 20, 20);
+}
+
+#gamecard2-image{
+    width: 180px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-image: url(gamecard2img.jpg);
+}
+#gamecard2-content1{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gamecard2-content2{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+
+#gamecard3{
+    width: 220px;
+    height: 250px;
+    margin: 5mm;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background-color: rgb(13, 20, 20);
+}
+#gamecard3-image{
+    width: 180px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-image: url(gamecard3img.jpg);
+}
+#gamecard3-content1{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gamecard3-content2{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+#gamecard4{
+    width: 220px;
+    height: 250px;
+    margin: 5mm;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background-color: rgb(13, 20, 20);
+}
+#gamecard4-image{
+    width: 180px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-image: url(gamecard4img.jpg);
+}
+#gamecard4-content1{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gamecard4-content2{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+#gamecard5{
+    width: 220px;
+    height: 250px;
+    margin: 5mm;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background-color: rgb(13, 20, 20);
+}
+#gamecard5-image{
+    width: 180px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-image: url(gamecard5img.jpg);
+}
+#gamecard5-content1{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gamecard5-content2{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+#gamecard6{
+    width: 220px;
+    height: 250px;
+    margin: 5mm;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background-color: rgb(13, 20, 20);
+}
+#gamecard6-image{
+    width: 180px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-image: url(gamecard6img.jpg);
+}
+#gamecard6-content1{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gamecard6-content2{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+#gamecard7{
+    width: 220px;
+    height: 250px;
+    margin: 5mm;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background-color: rgb(13, 20, 20);
+}
+#gamecard7-image{
+    width: 180px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-image: url(gamecard7img.jpg);
+}
+#gamecard7-content1{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gamecard7-content2{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+#gamecard8{
+    width: 220px;
+    height: 250px;
+    margin: 5mm;
+    padding: 25px 10px;
+    border-radius: 15px;
+    background-color: rgb(13, 20, 20);
+}
+#gamecard8-image{
+    width: 180px;
+    height: 150px;
+    margin: auto;
+    border-radius: 15px;
+    background-image: url(gamecard8img.jpg);
+}
+#gamecard8-content1{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#gamecard8-content2{
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+#od2id3{
+    width: 100%;
+    height: 500px;
+    margin: auto;
+    border-radius: 22px;
+    text-align: left;
+    padding: 40px;
+    /* position: absolute; */
+    display: flex;
+    flex-wrap: wrap;
+    
+    align-items: center;
+   
+    justify-content: space-evenly;
+    background-color: rgb(0, 0, 0);
+    
+}
+#od2id3h1{
+    position: absolute;
+    top: 196vh;
+    left: 24vh;
+}
+
+
+#gamelibrary{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+#gamelibrary h6{
+    color: rgba(123, 119, 119, 0.662);
+}
+#gamelibrarybutton{
+    border: 1px solid grey;
+    color: grey;
+    border-radius: 25px;
+    background:transparent;
+    width: 110px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+    padding: 12px;
+}
+#gamelibrarybutton:hover{
+    border-color: violet;
+    color: violet;
+}
+#gamelibrary3content{
+    text-align: left;
+}
+
+#gamelibrary1{
+    width: 100%;
+    margin: auto;
+    margin-bottom: 3mm;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#gamelibraryimg1{
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    text-align: center;
+    background-image: url(gamecard3img.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+
+#gamelibrary2{
+    width: 100%;
+    margin: auto;
+    margin-bottom: 3mm;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#gamelibraryimg2{
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    background-image: url(gamecard1img.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+
+#gamelibrary3{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+#gamelibraryimg3{
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    background-image: url(gamecard2img.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+
+footer{
+    padding: 15px;
+    text-align: center;
+    /* color: grey; */
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+}
